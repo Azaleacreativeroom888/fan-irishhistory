@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>アイルランドの歴史 | アイルランド史研究室</title>
+<meta name="robots" content="noai, noimageai">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cinzel+Decorative:wght@700;900&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg: #F3C531;
+    --bg-deep: #E3AE1B;
+    --paper: #FBE7A1;
+    --green-deep: #123524;
+    --green-mid: #1F5C3F;
+    --green-bright: #4F9E72;
+    --clover: #8DC63F;
+    --ink: #201804;
+    --gold-line: #9C6E12;
+    --maroon: #7A2E1D;
+  }
+
+  *{ margin:0; padding:0; box-sizing:border-box; }
+  html{ scroll-behavior:smooth; }
+
+  body{
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'EB Garamond', serif;
+    font-size: 19px;
+    line-height: 1.75;
+    background-image:
+      radial-gradient(circle at 15% 20%, rgba(255,255,255,0.10), transparent 45%),
+      radial-gradient(circle at 85% 75%, rgba(0,0,0,0.05), transparent 40%);
+  }
+
+  a{ color: var(--green-deep); }
+  .wrap{ max-width: 1040px; margin: 0 auto; padding: 0 28px; }
+
+  /* ---------- Header / Nav ---------- */
+  header{ background: var(--green-deep); color: var(--paper); border-bottom: 6px solid var(--gold-line); }
+  .nav-inner{
+    max-width: 1040px; margin:0 auto; padding: 18px 28px;
+    display:flex; align-items:center; justify-content:space-between;
+    flex-wrap: wrap; gap: 14px;
+  }
+  .brand{
+    font-family:'Cinzel', serif; font-weight:700; font-size: 1.15rem; letter-spacing: .06em;
+    color: var(--paper); text-decoration:none; display:flex; align-items:center; gap:10px;
+  }
+  .brand .mark{ color: var(--clover); font-size:1.3rem; }
+  nav ul{ list-style:none; display:flex; gap: 30px; flex-wrap: wrap; }
+  nav a{
+    color: var(--paper); text-decoration:none; font-family:'Cinzel', serif;
+    font-size: .82rem; letter-spacing: .12em; text-transform: uppercase; opacity: .88;
+    border-bottom: 1px solid transparent; padding-bottom: 3px;
+    transition: opacity .2s, border-color .2s;
+  }
+  nav a:hover{ opacity:1; border-color: #E9C24B; }
+  nav a.current{ opacity:1; border-color:#E9C24B; }
+
+  /* ---------- Article ---------- */
+  main{ max-width: 960px; margin: 0 auto; padding: 40px 24px 20px; }
+
+  .back-link{
+    display:inline-block; margin-bottom: 16px;
+    font-family:'JetBrains Mono', monospace; font-size: .76rem; letter-spacing: .04em;
+    color: var(--green-deep); text-decoration:none;
+    border-bottom: 1px solid rgba(18,53,36,.4); padding-bottom: 2px;
+  }
+  .back-link:hover{ color: var(--maroon); border-color: var(--maroon); }
+
+  .article{
+    background: #FFFBEA;
+    border: 1px solid rgba(18,53,36,.28);
+    border-top: 5px solid var(--green-mid);
+    padding: 28px 38px 44px;
+    font-family: 'Hiragino Kaku Gothic ProN','Noto Sans JP','Meiryo',sans-serif;
+    font-size: .95rem;
+    line-height: 1.9;
+    color: #202122;
+  }
+
+  .article h1{
+    font-family: 'Hiragino Mincho ProN','Noto Serif JP','Linux Libertine',Georgia,serif;
+    font-weight: 400; font-size: 1.95rem; line-height: 1.3;
+    margin: 0 0 4px; padding-bottom: 6px;
+    border-bottom: 1px solid #a2a9b1; color:#000;
+  }
+  .article .tagline{ font-size:.8rem; color:#54595d; margin: 6px 0 16px; }
+  .article p{ margin: .5em 0 .9em; }
+
+  /* ----- TOC (目次ボックス) ----- */
+  .toc{
+    display:block;
+    max-width: 460px;
+    background: #FBF3D2;
+    border: 2px solid var(--green-deep);
+    box-shadow: 6px 6px 0 var(--clover);
+    margin: 18px 0 34px;
+    font-size: .88rem; line-height: 1.6;
+  }
+  .toc summary{
+    display:flex; align-items:center; gap:10px;
+    cursor:pointer; list-style:none;
+    background: var(--green-deep); color: var(--paper);
+    padding: 9px 14px;
+    border-bottom: 3px solid var(--gold-line);
+  }
+  .toc summary::-webkit-details-marker{ display:none; }
+  .toc summary::before{
+    content:""; flex-shrink:0; width:9px; height:9px; border-radius:50%;
+    background: var(--clover); box-shadow: 0 0 6px var(--clover);
+  }
+  .toc-title{
+    font-family:'Cinzel', serif; letter-spacing:.14em; font-size: 1rem; line-height:1.2;
+  }
+  .toc-title small{
+    font-family:'Hiragino Kaku Gothic ProN','Noto Sans JP','Meiryo',sans-serif;
+    font-size:.72rem; letter-spacing:.1em; color:#E9C24B; margin-left:10px;
+  }
+  .toc summary::after{
+    content:"▲ 閉じる"; margin-left:auto;
+    font-family:'JetBrains Mono', monospace; font-size:.62rem; letter-spacing:.06em; color:#E9C24B;
+  }
+  .toc:not([open]) summary::after{ content:"▼ 開く"; }
+
+  .toc > ol{
+    list-style:none; margin:0; padding: 14px 18px 16px; counter-reset: t1;
+    background: repeating-linear-gradient(180deg, transparent 0 27px, rgba(18,53,36,.06) 27px 28px);
+  }
+  .toc > ol > li{ counter-increment: t1; margin: 10px 0 0; }
+  .toc > ol > li:first-child{ margin-top:0; }
+  .toc > ol > li > a{
+    display:flex; align-items:center; gap:10px;
+    font-weight:700; color: var(--green-deep); text-decoration:none;
+  }
+  .toc > ol > li > a::before{
+    content: counter(t1, decimal-leading-zero);
+    flex-shrink:0; min-width: 28px; text-align:center;
+    font-family:'JetBrains Mono', monospace; font-size:.72rem;
+    color:#fff; background: var(--green-mid); padding: 2px 0;
+  }
+  .toc > ol > li:nth-child(even) > a::before{ background: var(--maroon); }
+  .toc > ol > li > a:hover{ color: var(--maroon); }
+
+  .toc ol ol{
+    list-style:none; margin: 3px 0 0 13px; padding: 0 0 0 14px; counter-reset: t2;
+    border-left: 1px solid rgba(156,110,18,.6);
+  }
+  .toc ol ol > li{ counter-increment: t2; margin: 1px 0; }
+  .toc ol ol > li > a{
+    display:flex; align-items:baseline; gap:8px;
+    font-weight:400; color:#333; text-decoration:none; padding: 1px 0 1px 4px;
+  }
+  .toc ol ol > li > a::before{
+    content: counter(t1) "." counter(t2);
+    flex-shrink:0;
+    font-family:'JetBrains Mono', monospace; font-size:.7rem; color: var(--gold-line);
+  }
+  .toc ol ol > li > a:hover{ color: var(--maroon); }
+
+  /* ----- sections ----- */
+  .article h2{
+    font-family: 'Hiragino Mincho ProN','Noto Serif JP','Linux Libertine',Georgia,serif;
+    font-weight:400; font-size:1.5rem; line-height:1.3;
+    margin: 1.5em 0 .5em; padding-bottom: 3px;
+    border-bottom: 1px solid #a2a9b1; color:#000;
+  }
+  .article h3{
+    font-weight:700; font-size:1.1rem; margin: 1.1em 0 .3em; color:#000;
+  }
+  .article ul{ margin: .3em 0 .9em 1.6em; }
+  .article li{ margin-bottom: 3px; }
+  .article li::marker{ color: var(--green-mid); }
+  .yr{
+    font-family:'JetBrains Mono', monospace; font-size:.86em; color: var(--maroon);
+    margin-right:.4em;
+  }
+
+  .notes{
+    margin-top: 2.2em; font-size:.8rem; color:#54595d;
+    border-top: 1px solid #c8ccd1; padding-top: 10px;
+  }
+
+  /* ---------- Footer ---------- */
+  footer{ margin-top: 60px; background: var(--green-deep); color: var(--paper); padding: 50px 0 34px; border-top: 6px solid var(--gold-line); }
+  .footer-grid{ display:grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 36px; padding-bottom: 34px; }
+  .footer-title{
+    font-family:'Cinzel', serif; font-size: .85rem; letter-spacing:.14em;
+    text-transform:uppercase; color:#E9C24B; margin-bottom: 14px;
+  }
+  .footer-brand{ font-family:'Cinzel Decorative', serif; font-size: 1.2rem; margin-bottom: 10px; }
+  .footer-desc{ font-size:.92rem; opacity:.82; max-width: 320px; }
+  footer ul{ list-style:none; }
+  footer li{ margin-bottom: 9px; }
+  footer a{ color: var(--paper); opacity:.85; text-decoration:none; font-size:.94rem; }
+  footer a:hover{ opacity:1; text-decoration: underline; }
+  .footer-note{ border-top: 1px solid rgba(255,255,255,.15); padding-top: 22px; font-size: .78rem; opacity: .68; line-height: 1.6; }
+
+  @media (max-width: 640px){
+    .footer-grid{ grid-template-columns: 1fr; }
+    .article{ padding: 22px 18px 34px; }
+    .article h1{ font-size: 1.55rem; }
+    .article h2{ font-size: 1.28rem; }
+  }
+
+  @media (prefers-reduced-motion: reduce){ html{ scroll-behavior:auto; } }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav-inner">
+    <a href="index.html" class="brand"><span class="mark">☘</span>アイルランド史研究室</a>
+    <nav>
+      <ul>
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="blog.html">BLOG</a></li>
+        <li><a href="gallery.html" class="current">GALLERY</a></li>
+        <li><a href="about.html">ABOUT</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <a class="back-link" href="gallery.html">← GALLERY へ戻る</a>
+
+  <article class="article">
+    <h1>アイルランドの歴史</h1>
+    <p class="tagline">アイルランド史研究室 より</p>
+
+    <p>この項目では、アイルランドの歴史における主な出来事を、先史時代から現代まで時代ごとに整理して記述する。</p>
+
+    <details class="toc" open>
+      <summary><span class="toc-title">CONTENTS<small>目次</small></span></summary>
+      <ol>
+        <li><a href="#e1">先史・ケルトの時代</a>
+          <ol>
+            <li><a href="#e1-1">先史時代</a></li>
+            <li><a href="#e1-2">ケルト文化の広がり</a></li>
+            <li><a href="#e1-3">王と法</a></li>
+            <li><a href="#e1-4">神話と物語</a></li>
+          </ol>
+        </li>
+        <li><a href="#e2">キリスト教化と修道院文化</a>
+          <ol>
+            <li><a href="#e2-1">布教のはじまり</a></li>
+            <li><a href="#e2-2">学問と芸術の中心</a></li>
+            <li><a href="#e2-3">海を渡る修道士たち</a></li>
+          </ol>
+        </li>
+        <li><a href="#e3">ヴァイキングの時代</a>
+          <ol>
+            <li><a href="#e3-1">襲撃のはじまり</a></li>
+            <li><a href="#e3-2">都市の誕生</a></li>
+            <li><a href="#e3-3">クロンターフの戦い</a></li>
+          </ol>
+        </li>
+        <li><a href="#e4">ノルマン侵入と中世</a>
+          <ol>
+            <li><a href="#e4-1">ノルマン人の上陸</a></li>
+            <li><a href="#e4-2">アイルランド卿領</a></li>
+            <li><a href="#e4-3">ゲール化と抵抗</a></li>
+          </ol>
+        </li>
+        <li><a href="#e5">近世の征服と入植</a>
+          <ol>
+            <li><a href="#e5-1">チューダー朝による統治強化</a></li>
+            <li><a href="#e5-2">九年戦争と入植</a></li>
+            <li><a href="#e5-3">内乱と征服</a></li>
+          </ol>
+        </li>
+        <li><a href="#e6">刑罰法と合同</a>
+          <ol>
+            <li><a href="#e6-1">プロテスタント優位の体制</a></li>
+            <li><a href="#e6-2">愛国派と1798年の反乱</a></li>
+            <li><a href="#e6-3">合同法</a></li>
+            <li><a href="#e6-4">カトリック解放へ</a></li>
+          </ol>
+        </li>
+        <li><a href="#e7">大飢饉と移民</a>
+          <ol>
+            <li><a href="#e7-1">ジャガイモへの依存</a></li>
+            <li><a href="#e7-2">飢饉と政府の対応</a></li>
+            <li><a href="#e7-3">人口の減少と移民</a></li>
+            <li><a href="#e7-4">残されたもの</a></li>
+          </ol>
+        </li>
+        <li><a href="#e8">独立への道</a>
+          <ol>
+            <li><a href="#e8-1">土地問題と自治運動</a></li>
+            <li><a href="#e8-2">文化復興と武装化</a></li>
+            <li><a href="#e8-3">イースター蜂起</a></li>
+            <li><a href="#e8-4">独立戦争と分割</a></li>
+          </ol>
+        </li>
+        <li><a href="#e9">自由国から共和国へ</a>
+          <ol>
+            <li><a href="#e9-1">内戦</a></li>
+            <li><a href="#e9-2">デ・ヴァレラの時代</a></li>
+            <li><a href="#e9-3">共和国と欧州への参加</a></li>
+            <li><a href="#e9-4">経済の変化</a></li>
+          </ol>
+        </li>
+        <li><a href="#e10">北アイルランド問題と現代</a>
+          <ol>
+            <li><a href="#e10-1">分割後の北アイルランド</a></li>
+            <li><a href="#e10-2">「ザ・トラブルズ」</a></li>
+            <li><a href="#e10-3">和平への歩み</a></li>
+            <li><a href="#e10-4">現在</a></li>
+          </ol>
+        </li>
+      </ol>
+    </details>
+
+    <h2 id="e1">先史・ケルトの時代（〜5世紀）</h2>
+    <h3 id="e1-1">先史時代</h3>
+    <p>アイルランド島に人が住み始めたのは紀元前8000年頃とされる。狩猟と採集の暮らしから農耕へと移り、紀元前3200年頃にはボイン川流域にニューグレンジなどの巨大な石室墓が築かれた。これらはギザの大ピラミッドよりも古い建造物である。</p>
+    <h3 id="e1-2">ケルト文化の広がり</h3>
+    <p>鉄器時代にケルト系の言語と文化が島に広まり、のちのゲール語（アイルランド語）の土台になったと考えられている。ただし、大規模な移住があったのか、文化だけが伝わったのかについては研究者の間でも意見が分かれている。ブリテン島を支配したローマ帝国は、アイルランドまでは征服しなかった。</p>
+    <h3 id="e1-3">王と法</h3>
+    <p>島には「トゥアハ」と呼ばれる小さな王国が数多く並び立ち、その上に有力な王、さらに名目上の上王が置かれた。ブレホン法と呼ばれる慣習法が整えられ、のちに文書にまとめられている。</p>
+    <h3 id="e1-4">神話と物語</h3>
+    <p>ウラド物語群やフィアナ物語群といった英雄譚は長く口承で伝えられ、のちに修道院で書き留められた。古代アイルランドの世界観を知る数少ない手がかりである。</p>
+
+    <h2 id="e2">キリスト教化と修道院文化（5〜8世紀）</h2>
+    <h3 id="e2-1">布教のはじまり</h3>
+    <p>5世紀にパトリキウスらの活動によってキリスト教が広まった。伝承では432年が布教開始の年とされるが、年代には諸説ある。ローマ帝国の教会が司教区を中心に組織されていたのに対し、アイルランドでは修道院が教会の中心になった点が特徴的である。</p>
+    <h3 id="e2-2">学問と芸術の中心</h3>
+    <p>修道院は学問と写本制作の拠点となり、聖書や古典、そして土着の物語が書き写された。8世紀末から9世紀初めに作られたとされる「ケルズの書」は、渦巻きや組紐の文様で飾られた装飾写本の代表作である。石に彫られたハイクロスや、タラのブローチのような金工品にも、この時代の高い工芸水準がうかがえる。</p>
+    <h3 id="e2-3">海を渡る修道士たち</h3>
+    <ul>
+      <li><span class="yr">563年</span>コルンバがスコットランド西岸のアイオナ島に修道院を開く。</li>
+      <li><span class="yr">6〜7世紀</span>コルンバヌスらが大陸ヨーロッパへ渡り、各地に修道院を築く。</li>
+    </ul>
+    <p>この時代のアイルランドは、のちに「聖者と学者の島」と呼ばれるようになった。</p>
+
+    <h2 id="e3">ヴァイキングの時代（8世紀末〜11世紀）</h2>
+    <h3 id="e3-1">襲撃のはじまり</h3>
+    <p>795年、北欧から来た人々による最初の襲撃が記録に残る。金銀の聖具を蓄えた沿岸や島の修道院が主な標的となり、島は長く続く襲撃にさらされた。</p>
+    <h3 id="e3-2">都市の誕生</h3>
+    <p>9世紀半ば以降、ヴァイキングは「ロングフォート」と呼ばれる防御つきの船着場を各地に築いた。これがダブリン、ウォーターフォード、リムリックなどの港町の起源となり、交易の拠点として発展していく。襲撃者であった彼らは、やがて島の経済と政治に組み込まれていった。</p>
+    <h3 id="e3-3">クロンターフの戦い</h3>
+    <p>1014年、ブライアン・ボルの軍勢がダブリン近郊のクロンターフで、ヴァイキングとレンスターの連合勢力と戦った。ブライアン側が勝利したものの、ブライアン自身は戦死している。戦後もダブリンなどのヴァイキング系の都市は存続し、アイルランド社会の一部として残り続けた。</p>
+
+    <h2 id="e4">ノルマン侵入と中世（12〜15世紀）</h2>
+    <h3 id="e4-1">ノルマン人の上陸</h3>
+    <p>1169年、王位を追われたレンスター王ダーマット・マクマローが援軍を求めたことをきっかけに、ノルマン系の騎士たちがアイルランドに上陸した。1171年にはイングランド王ヘンリー2世自らが渡来し、多くの首長や領主が臣従を誓った。1175年のウィンザー条約でも、両者の関係が取り決められている。</p>
+    <h3 id="e4-2">アイルランド卿領</h3>
+    <p>これ以降、イングランド王は「アイルランド卿」の称号を持つようになった。しかし王権の支配が島全体に及んだわけではなく、ゲール系の首長が実権を保つ地域も多く残った。</p>
+    <h3 id="e4-3">ゲール化と抵抗</h3>
+    <ul>
+      <li><span class="yr">1315年</span>スコットランド王ロバート・ブルースの弟エドワードがアイルランドに侵攻する。</li>
+      <li><span class="yr">1348年</span>黒死病が到来し、ノルマン系の入植者が多い都市部が大きな打撃を受ける。</li>
+      <li><span class="yr">1366年</span>キルケニー法が制定され、入植者がゲール語や習慣を取り入れる「ゲール化」を禁じようとした。</li>
+    </ul>
+    <p>15世紀には、イングランド王権が直接及ぶ範囲はダブリン周辺の「ペイル」と呼ばれる地域にまで縮小していった。</p>
+
+    <h2 id="e5">近世の征服と入植（16〜17世紀）</h2>
+    <h3 id="e5-1">チューダー朝による統治強化</h3>
+    <p>1541年、ヘンリー8世が「アイルランド王」を称した。宗教改革が進むなかでも、島の住民の多くはカトリックにとどまり、宗教の違いと支配をめぐる対立が重なっていくことになる。</p>
+    <h3 id="e5-2">九年戦争と入植</h3>
+    <ul>
+      <li><span class="yr">1594〜1603年</span>九年戦争。ヒュー・オニールらアルスターの首長たちがイングランドに抗戦する。</li>
+      <li><span class="yr">1601年</span>キンセイルの戦いで、スペインの援軍を得たアイルランド側が敗れる。</li>
+      <li><span class="yr">1607年</span>有力な首長たちが大陸へ去る「伯爵たちの逃亡」。</li>
+      <li><span class="yr">1609年頃〜</span>アルスターに、スコットランドやイングランドからプロテスタントの入植者が送り込まれる（アルスター植民）。</li>
+    </ul>
+    <h3 id="e5-3">内乱と征服</h3>
+    <p>1641年の反乱をきっかけに、島は長い戦乱に巻き込まれた。1649年から53年にかけて、オリバー・クロムウェル率いる軍がアイルランドを制圧し、カトリック系の地主から大規模に土地が没収された。1690年には、ボイン川の戦いでウィリアム3世がジェームズ2世の軍を破り、翌1691年のリムリック条約で戦争は終結した。</p>
+
+    <h2 id="e6">刑罰法と合同（18世紀〜1801年）</h2>
+    <h3 id="e6-1">プロテスタント優位の体制</h3>
+    <p>1690年代以降に整えられた刑罰法によって、カトリック教徒は土地の所有や公職、教育などで大きな制限を受けた。土地の多くはプロテスタントの地主の手に渡り、人口の大半を占めるカトリックの農民は小作人として暮らすことになった。</p>
+    <h3 id="e6-2">愛国派と1798年の反乱</h3>
+    <ul>
+      <li><span class="yr">1782年</span>グラタン議会。アイルランド議会が立法上の自立を得る。</li>
+      <li><span class="yr">1791年</span>ウルフ・トーンらがユナイテッド・アイリッシュメンを結成し、宗派を超えた改革を訴える。</li>
+      <li><span class="yr">1798年</span>フランスの支援も受けて反乱が起きるが、鎮圧される。</li>
+    </ul>
+    <h3 id="e6-3">合同法</h3>
+    <p>反乱の後、1800年に合同法が成立し、1801年1月1日にグレートブリテン及びアイルランド連合王国が発足した。アイルランド議会は廃止され、議員はロンドンのウェストミンスターに送られることになった。</p>
+    <h3 id="e6-4">カトリック解放へ</h3>
+    <p>ダニエル・オコンネルが率いた大衆運動の結果、1829年にカトリック解放法が成立し、カトリック教徒も議員になれるようになった。</p>
+
+    <h2 id="e7">大飢饉と移民（1840年代）</h2>
+    <h3 id="e7-1">ジャガイモへの依存</h3>
+    <p>19世紀前半、土地の乏しい小作農の多くは、狭い畑でも収穫が見込めるジャガイモを主食としていた。1845年、ジャガイモの疫病が島を襲い、収穫が壊滅的な打撃を受けたことが、飢饉の引き金となった。</p>
+    <h3 id="e7-2">飢饉と政府の対応</h3>
+    <p>飢饉は1845年から1852年頃まで続いた。穀物などの食料が島から輸出され続けていたこともあり、政府の救済策が不十分だったという批判が、のちのちまで残ることになる。1846年には穀物法が廃止されたが、事態は容易には好転しなかった。</p>
+    <h3 id="e7-3">人口の減少と移民</h3>
+    <p>死者は約100万人、国外へ移住した人々も同程度かそれ以上にのぼるとされる。移民の行き先はアメリカ、イギリス、カナダ、オーストラリアなどで、劣悪な環境の移民船は「棺桶船」と呼ばれた。飢饉後も移民の流出は続き、島の人口は20世紀初めにはピーク時のおよそ半分にまで減った。</p>
+    <h3 id="e7-4">残されたもの</h3>
+    <p>この時代に生まれた各地のアイルランド系移民のコミュニティは、のちに本国の政治や独立運動にも大きな影響を与えた。</p>
+
+    <h2 id="e8">独立への道（1870年代〜1921年）</h2>
+    <h3 id="e8-1">土地問題と自治運動</h3>
+    <p>1879年にマイケル・ダヴィットらが土地同盟を結成し、小作人の権利を求める運動が広がった。政治の場ではチャールズ・スチュワート・パーネルが自治（ホームルール）運動を率いる。1886年と1893年の自治法案はいずれも成立せず、1912年に提出された第三次法案は1914年に成立したものの、第一次世界大戦のために実施が見送られた。</p>
+    <h3 id="e8-2">文化復興と武装化</h3>
+    <ul>
+      <li><span class="yr">1884年</span>ゲーリック競技協会（GAA）が設立される。</li>
+      <li><span class="yr">1893年</span>ゲール語の復興を目指すゲール語連盟が発足する。</li>
+      <li><span class="yr">1913年</span>自治に反対するアルスター義勇軍と、自治を支持するアイルランド義勇軍がそれぞれ結成される。</li>
+    </ul>
+    <h3 id="e8-3">イースター蜂起</h3>
+    <p>1916年4月、ダブリンで共和国の樹立を掲げた蜂起が起きた。蜂起はわずか数日で鎮圧されたが、指導者たちが処刑されたことで世論は大きく変わり、独立を求める声が強まっていった。</p>
+    <h3 id="e8-4">独立戦争と分割</h3>
+    <ul>
+      <li><span class="yr">1918年</span>総選挙でシン・フェイン党が圧勝する。</li>
+      <li><span class="yr">1919年</span>議員たちがダブリンでダーイル（議会）を開き、独立を宣言。独立戦争が始まる。</li>
+      <li><span class="yr">1920年</span>アイルランド統治法により、南北にそれぞれ議会が置かれることになる。</li>
+      <li><span class="yr">1921年</span>12月に英愛条約が調印され、戦争が終結する。</li>
+    </ul>
+
+    <h2 id="e9">自由国から共和国へ（1922年〜1990年代）</h2>
+    <h3 id="e9-1">内戦</h3>
+    <p>1922年、条約に基づいてアイルランド自由国が発足した。しかし条約の内容をめぐって賛成派と反対派が対立し、1922年から23年にかけて内戦が起きた。この過程で、条約交渉にあたったマイケル・コリンズも命を落としている。</p>
+    <h3 id="e9-2">デ・ヴァレラの時代</h3>
+    <p>1932年にエイモン・デ・ヴァレラ率いるフィアナ・フォイルが政権に就き、1937年には新憲法が制定されて国名は「エール」となった。第二次世界大戦ではアイルランドは中立を保ち、国内では戦時の状況が「非常事態」と呼ばれた。</p>
+    <h3 id="e9-3">共和国と欧州への参加</h3>
+    <ul>
+      <li><span class="yr">1949年</span>アイルランド共和国が正式に発足し、イギリス連邦から離脱する。</li>
+      <li><span class="yr">1973年</span>欧州共同体（EEC）に加盟する。</li>
+    </ul>
+    <h3 id="e9-4">経済の変化</h3>
+    <p>長く移民の流出と経済の停滞に悩まされてきたが、1990年代半ばから急速な成長を遂げ、「ケルトの虎」と呼ばれた。その後、2008年の世界金融危機では大きな打撃を受けている。</p>
+
+    <h2 id="e10">北アイルランド問題と現代（1960年代後半〜現在）</h2>
+    <h3 id="e10-1">分割後の北アイルランド</h3>
+    <p>分割後の北アイルランドでは、イギリスとの結びつきを重んじるプロテスタント系のユニオニストが政治の主導権を握っていた。カトリック系の住民は、住宅や雇用、選挙制度での不平等を訴え、1960年代後半に公民権運動が広がった。</p>
+    <h3 id="e10-2">「ザ・トラブルズ」</h3>
+    <p>運動への対応をきっかけに衝突が激化し、1969年にはイギリス軍が派遣された。1972年1月にはデリーで「血の日曜日事件」が起き、緊張はさらに高まった。IRAなどの武装組織と治安部隊、対立する準軍事組織の間で暴力が続き、約30年の間に3,500人を超える死者が出たとされる。</p>
+    <h3 id="e10-3">和平への歩み</h3>
+    <ul>
+      <li><span class="yr">1994年</span>IRAが停戦を宣言する。</li>
+      <li><span class="yr">1998年</span>4月、ベルファスト合意（グッド・フライデー合意）が成立。権力分有の仕組みが定められ、南北の住民投票でも承認された。</li>
+    </ul>
+    <h3 id="e10-4">現在</h3>
+    <p>和平のもとで北アイルランドは安定に向かったが、2016年にイギリスがEU離脱を決めると、アイルランド島の国境をどう扱うかという問題が再び注目された。この問題には、2023年のウィンザー枠組みなどの取り決めで対応が図られている。最新の状況は変わり続けているため、ここでは大まかな流れの紹介にとどめる。</p>
+
+    <p class="notes">この記事は学習記録として個人が作成したものであり、年代や出来事の評価には諸説ある。内容は今後の学習にあわせて加筆・修正される。</p>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-brand">☘ アイルランド史研究室</p>
+        <p class="footer-desc">アイルランドの歴史を自分のペースで学ぶ、個人の研究ノートサイトです。史実の解釈には諸説あり、学習途上の記録として公開しています。</p>
+      </div>
+      <div>
+        <p class="footer-title">Pages</p>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-title">Notice</p>
+        <ul>
+          <li style="opacity:.75; font-size:.85rem; line-height:1.6;">当サイトの文章・画像は生成AIの学習利用を許可しません。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-note">
+      本サイトのテキストおよび画像は、生成AIの学習データとしての使用を禁じます。/ The text and images on this site may not be used for AI training purposes.
+      <br>© Azalea Creative Room. Personal history study project — for educational purposes.
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
